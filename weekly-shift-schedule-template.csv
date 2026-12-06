@@ -1,0 +1,5 @@
+Employee,Role,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday,Total Hours
+Ayesha Khan,Server,09:00-17:00,09:00-17:00,OFF,09:00-17:00,09:00-17:00,10:00-18:00,OFF,40
+Bilal Ahmed,Cook,11:00-19:00,11:00-19:00,11:00-19:00,OFF,11:00-19:00,11:00-19:00,OFF,40
+Sara Malik,Cashier,08:00-16:00,OFF,08:00-16:00,08:00-16:00,08:00-16:00,OFF,09:00-17:00,40
+Usman Raza,Supervisor,09:00-17:00,09:00-17:00,09:00-17:00,09:00-17:00,OFF,10:00-18:00,10:00-18:00,48
